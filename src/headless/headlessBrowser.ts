@@ -38,6 +38,7 @@ export async function runShadingSceneHeadlessChrome(
       args: [
         '--headless=new',
         '--enable-webgl2',
+        '--enable-unsafe-swiftshader', // Allow software WebGL2 when no GPU is available
         '--no-sandbox',
         '--disable-dev-shm-usage', // Overcome limited resource problems
         `--js-flags=--max_old_space_size=${options.maxOldSpaceSize}`, // Increase V8 heap size
