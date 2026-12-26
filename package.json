@@ -62,7 +62,7 @@
   },
   "optionalDependencies": {
     "commander": "^15.0.0",
-    "puppeteer": "26.2.0",
+    "puppeteer": "26.3.0",
     "tsup": "^9.0.0"
   },
   "bin": {
